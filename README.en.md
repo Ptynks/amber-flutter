@@ -99,7 +99,7 @@
 
 ### Download the demo APK
 
-A ready-to-install release build is bundled in the repo: **[amber.apk](amber.apk)**
+Get `amber.apk` from **[GitHub Releases v1.0.0](https://github.com/Ptynks/amber-flutter/releases/latest)**
 (`com.ptynks.amber`, versionCode 10, ~22 MB). Install it with `adb install -r amber.apk`,
 or open the file on an Android device with "Install from unknown sources" enabled.
 This is a plain release build **without** Shorebird OTA; use
