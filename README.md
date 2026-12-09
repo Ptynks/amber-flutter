@@ -26,6 +26,9 @@
 
 ## Giao diện (Screenshots)
 
+> [!NOTE]
+> **Ghi chú về ảnh chụp màn hình:** Các ảnh dưới đây chỉ dùng để minh họa giao diện. Poster, tên phim, khung hình và mọi tài sản hình ảnh khác xuất hiện trong ảnh thuộc về chủ sở hữu hợp pháp tương ứng, được truy xuất từ API bên thứ ba. Tác giả không sở hữu các nội dung đó và không sử dụng chúng cho mục đích thương mại.
+
 <table>
   <tr>
     <td align="center" width="25%">

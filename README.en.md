@@ -26,6 +26,9 @@
 
 ## Screenshots
 
+> [!NOTE]
+> **Note on screenshots:** The images below illustrate the interface only. Posters, movie titles, stills and any other visual assets shown in them belong to their respective rights holders and are retrieved from third-party APIs. The author does not own that content and does not use it for commercial purposes.
+
 <table>
   <tr>
     <td align="center" width="25%">
