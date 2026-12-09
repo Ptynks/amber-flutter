@@ -97,6 +97,13 @@
 
 ## Cài đặt & Chạy thử
 
+### Tải APK demo
+
+Build release đóng gói sẵn trong repo: **[amber.apk](amber.apk)** (`com.ptynks.amber`,
+versionCode 10, ~22 MB). Cài bằng `adb install -r amber.apk` hoặc mở file trên Android
+(cần bật "Cài đặt từ nguồn không xác định"). Đây là bản release thường, **không kèm**
+cơ chế OTA của Shorebird; để build bản có OTA dùng `tool/release.sh <build-number>`.
+
 ### Yêu cầu môi trường
 
 - Flutter SDK tương thích Dart `^3.12.2`

@@ -97,6 +97,14 @@
 
 ## Getting Started
 
+### Download the demo APK
+
+A ready-to-install release build is bundled in the repo: **[amber.apk](amber.apk)**
+(`com.ptynks.amber`, versionCode 10, ~22 MB). Install it with `adb install -r amber.apk`,
+or open the file on an Android device with "Install from unknown sources" enabled.
+This is a plain release build **without** Shorebird OTA; use
+`tool/release.sh <build-number>` for an OTA-enabled base.
+
 ### Prerequisites
 
 - Flutter SDK matching Dart `^3.12.2`

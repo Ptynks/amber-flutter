@@ -42,6 +42,8 @@ app.*.map.json
 # Release artifacts + internal design review (local only)
 /dist/
 *.apk
+# Ngoại lệ: APK demo đính kèm trong repo để tải về
+!/amber.apk
 .impeccable/
 
 # Android Studio will place build artifacts here
