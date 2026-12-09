@@ -100,3 +100,8 @@ Trang chủ và tìm kiếm tự gộp kết quả các nguồn đang bật.
 
 Viết lại từ bản Amber Expo/React Native (đã archive locally). Cùng hệ thống thiết
 kế với portfolio: Greek Noir / Ryoku Linux.
+
+## License
+
+[MIT](LICENSE) — áp dụng cho code trong repo. Nội dung phim và dữ liệu từ các API
+cộng đồng không thuộc phạm vi license này.
