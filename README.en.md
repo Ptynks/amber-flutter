@@ -6,14 +6,7 @@
 
 [🇻🇳 Tiếng Việt](README.md) · 🇺🇸 **English**
 
-<!-- =======================================================================
-     INSERT BANNER IMAGE HERE:
-     1. Place your image at: docs/screenshots/banner.png
-     2. Remove this comment block and uncomment the <img> tag below
-     ======================================================================= -->
-<!-- <img src="docs/screenshots/banner.png" alt="Amber Banner" width="100%" /> -->
-
-> **[Placeholder — Banner]** Add your banner image to `docs/screenshots/banner.png` and uncomment the `<img>` tag above to display it here.
+<img src="docs/screenshots/banner.png" alt="Amber Banner" width="100%" />
 
 </div>
 

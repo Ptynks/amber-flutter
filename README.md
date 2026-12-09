@@ -6,14 +6,7 @@
 
 🇻🇳 **Tiếng Việt** · [🇺🇸 English](README.en.md)
 
-<!-- =======================================================================
-     CHÈN ẢNH BANNER TẠI ĐÂY:
-     1. Đặt ảnh vào thư mục: docs/screenshots/banner.png
-     2. Xóa dòng chú thích bên dưới và bỏ comment thẻ <img>
-     ======================================================================= -->
-<!-- <img src="docs/screenshots/banner.png" alt="Amber Banner" width="100%" /> -->
-
-> **[Placeholder — Banner]** Đặt ảnh banner vào `docs/screenshots/banner.png` rồi bỏ comment thẻ `<img>` phía trên để hiển thị tại đây.
+<img src="docs/screenshots/banner.png" alt="Amber Banner" width="100%" />
 
 </div>
 
